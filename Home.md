@@ -3,4 +3,5 @@
 Welcome to the project Wiki!
 
 ## Pages
-[STM32duino on stm32_smart](stm32duino)
+- [Creating a project with STM32CubeMX](stm32cubemx)
+- [STM32duino on stm32_smart](stm32duino)
